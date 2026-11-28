@@ -159,6 +159,7 @@ class Entity:
         vectorx = self.vx
         vectory = self.vy
         pygame.draw.line(screen, (255, 0, 0), (self.x, self.y), (self.x+vectorx*1, self.y+vectory*1), 2)
+        pygame.draw.line(screen, (0,255,0), (self.x, self.y), (vectorx, vectory), 2)
 
     def draw(self, screen: pygame.Surface) -> None:
         # Dibuja el rectángulo ya rotado usando tu matriz homogénea
